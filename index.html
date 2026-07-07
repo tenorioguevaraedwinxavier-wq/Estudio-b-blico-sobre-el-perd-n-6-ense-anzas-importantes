@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estudio bíblico sobre el perdón · 6 enseñanzas</title>
+  <!-- Fuente elegante y legible -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f8f6f0;
+      font-family: 'Inter', sans-serif;
+      color: #1e1e1e;
+      padding: 2rem 1rem;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 32px;
+      box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.1);
+      padding: 2.5rem 2rem;
+    }
+
+    /* encabezado */
+    .header {
+      border-bottom: 2px solid #e8e3d7;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #1f2a3f;
+      line-height: 1.2;
+    }
+
+    .header h1 span {
+      background: linear-gradient(145deg, #b8864b, #9c6e3b);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    .byline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.4rem 0.8rem;
+      margin-top: 0.6rem;
+      font-size: 1rem;
+      color: #4a4f5e;
+    }
+
+    .byline .name {
+      font-weight: 600;
+      color: #1f2a3f;
+    }
+
+    .byline .badge {
+      background: #eae5d9;
+      padding: 0.2rem 0.8rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      color: #3d3d3d;
+      text-transform: uppercase;
+    }
+
+    .intro {
+      background: #f4f1ea;
+      padding: 1.4rem 1.8rem;
+      border-radius: 20px;
+      margin-bottom: 2.5rem;
+      border-left: 4px solid #b8864b;
+      font-size: 1.05rem;
+      color: #2c2f3a;
+    }
+
+    .intro strong {
+      color: #1f2a3f;
+    }
+
+    /* enseñanza */
+    .teaching {
+      margin-bottom: 2.8rem;
+    }
+
+    .teaching-number {
+      display: inline-block;
+      background: #1f2a3f;
+      color: white;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.15rem 1rem;
+      border-radius: 40px;
+      letter-spacing: 0.3px;
+      margin-bottom: 0.5rem;
+    }
+
+    .teaching h2 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: #1f2a3f;
+      margin-bottom: 0.4rem;
+      line-height: 1.2;
+    }
+
+    .teaching .verse-ref {
+      font-weight: 500;
+      color: #b8864b;
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+      display: inline-block;
+    }
+
+    .verse-box {
+      background: #f9f7f2;
+      border-radius: 16px;
+      padding: 1.2rem 1.6rem;
+      margin: 0.8rem 0 1.2rem 0;
+      border-left: 3px solid #b8864b;
+      font-style: italic;
+      color: #1e2a3a;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    .verse-box .citation {
+      display: block;
+      margin-top: 0.4rem;
+      font-style: normal;
+      font-weight: 600;
+      color: #7a613f;
+      font-size: 0.9rem;
+    }
+
+    .teaching p {
+      margin-top: 0.6rem;
+      color: #2b2f3c;
+    }
+
+    .teaching p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .highlight {
+      background: #fdf9f0;
+      padding: 0.2rem 0.3rem;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .teaching .small-note {
+      font-size: 0.95rem;
+      color: #4f5568;
+      margin-top: 0.5rem;
+      background: #f2efe8;
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+      display: inline-block;
+    }
+
+    /* ejemplo extra (7 ejemplos) */
+    .extra-example {
+      background: #f1efe8;
+      border-radius: 20px;
+      padding: 1.2rem 1.6rem;
+      margin: 1rem 0 0.5rem 0;
+      font-size: 0.95rem;
+      border: 1px solid #ddd8cc;
+      display: inline-block;
+    }
+
+    .extra-example strong {
+      color: #1f2a3f;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e0dad0;
+      margin: 2.2rem 0 1.8rem 0;
+    }
+
+    .footer-note {
+      background: #f4f1ea;
+      border-radius: 20px;
+      padding: 1.6rem 2rem;
+      margin-top: 2.5rem;
+      border-left: 4px solid #b8864b;
+    }
+
+    .footer-note p {
+      font-size: 1rem;
+      color: #2b2f3c;
+    }
+
+    .footer-note strong {
+      color: #1f2a3f;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem 1rem;
+      }
+      .header h1 {
+        font-size: 1.8rem;
+      }
+      .intro {
+        padding: 1rem 1.2rem;
+      }
+      .teaching h2 {
+        font-size: 1.3rem;
+      }
+      .verse-box {
+        padding: 0.9rem 1.2rem;
+      }
+      .byline {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- encabezado -->
+    <div class="header">
+      <h1>Estudio bíblico sobre el perdón: <span>6 enseñanzas importantes</span></h1>
+      <div class="byline">
+        <span class="name">M.I.C.P.JC.</span>
+        <span class="badge">Revisado por el Pastor Romel Tenorio M.</span>
+        <span style="color: #6e6f7a;">•</span>
+        <span style="color: #4a4f5e;">Pastor Y Ministro</span>
+      </div>
+    </div>
+
+    <!-- intro -->
+    <div class="intro">
+      El perdón es muy importante en la Biblia. El perdón revela el amor de Dios y es la solución a muchos problemas. Aquí encontrarás seis lecciones importantes de la Biblia sobre el perdón.
+    </div>
+
+    <!-- 1. Dios perdona -->
+    <div class="teaching">
+      <div class="teaching-number">1</div>
+      <h2>Dios perdona</h2>
+      <div class="verse-box">
+        Antes sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros en Cristo.
+        <span class="citation">(Efesios 4:32)</span>
+      </div>
+      <p>Dios perdona a toda persona que se arrepiente de verdad y acepta a Jesús como su Salvador. No importa cuántos pecados hayas cometido ni cuán graves sean, ¡Dios lo perdona todo! Cuando perdonas, imitas a Jesús.</p>
+    </div>
+
+    <!-- 2. El perdón libera -->
+    <div class="teaching">
+      <div class="teaching-number">2</div>
+      <h2>El perdón libera</h2>
+      <div class="verse-box">
+        Bienaventurado aquel cuya transgresión ha sido perdonada, y cubierto su pecado.
+        <span class="citation">(Salmo 32:1)</span>
+      </div>
+      <p>No hay nada mejor que sentirse perdonado, libre de toda culpa. El perdón de Dios nos libera de la condenación. El perdón también es un acto de liberación para quien perdona: liberación del peso del dolor, el resentimiento y el rencor.</p>
+      <!-- pequeño bloque extra (7 ejemplos) -->
+      <div class="extra-example">
+        <strong>7 ejemplos bíblicos</strong> del perdón transformador de Dios
+      </div>
+    </div>
+
+    <!-- 3. Quien ama, perdona -->
+    <div class="teaching">
+      <div class="teaching-number">3</div>
+      <h2>Quien ama, perdona</h2>
+      <div class="verse-box">
+        Sobre todo, tengan entre ustedes un ferviente amor, porque el amor cubre una multitud de pecados.
+        <span class="citation">(1 Pedro 4:8)</span>
+      </div>
+      <p>Perdonas a quienes amas porque el amor es incondicional. Perdonar no es aceptar la ofensa de alguien. Perdonar es resolver la situación sin guardar rencor, entendiendo que quien te ofendió es un pecador como tú, alguien que necesita el amor, la presencia y transformación que hay en Jesús.</p>
+    </div>
+
+    <!-- 4. Quien ha sido perdonado, ama -->
+    <div class="teaching">
+      <div class="teaching-number">4</div>
+      <h2>Quien ha sido perdonado, ama</h2>
+      <div class="verse-box">
+        Por lo cual te digo que sus muchos pecados son perdonados puesto que amó mucho. Pero al que se le perdona poco, poco ama.
+        <span class="citation">(Lucas 7:47)</span>
+      </div>
+      <p>El perdón genera gratitud. Cuando una persona comprende que ha sido perdonada, aunque no lo mereciera, amará a quien le ofreció el perdón.</p>
+    </div>
+
+    <!-- 5. El perdón no tiene límites -->
+    <div class="teaching">
+      <div class="teaching-number">5</div>
+      <h2>El perdón no tiene límites</h2>
+      <div class="verse-box">
+        Entonces se le acercó Pedro y le dijo: Señor, ¿cuántas veces perdonaré a mi hermano que peque contra mí? ¿Hasta siete? Jesús le dijo: No te digo hasta siete, sino aun hasta setenta veces siete.
+        <span class="citation">(Mateo 18:21-22)</span>
+      </div>
+      <p>¡Perderás la cuenta mucho antes de llegar a 490 veces! El perdón de Dios no termina; el tuyo tampoco debería imponer condiciones. Perdona a quienes te hirieron y deja que el dolor se desvanezca con el tiempo. No guardes rencor, sino que libera el perdón incluso si te han decepcionado repetidamente.</p>
+    </div>
+
+    <!-- 6. El perdón genera más perdón -->
+    <div class="teaching">
+      <div class="teaching-number">6</div>
+      <h2>El perdón genera más perdón</h2>
+      <div class="verse-box">
+        Porque si perdonan a los hombres sus ofensas, su Padre celestial también les perdonará a ustedes. Pero si no perdonan a los hombres, tampoco su Padre les perdonará sus ofensas.
+        <span class="citation">(Mateo 6:14-15)</span>
+      </div>
+      <p>Si realmente comprendes el perdón de Dios, estarás dispuesto a perdonar a los demás. La falta de perdón es una falta de comprensión del amor de Dios. Cuando Dios perdona, tú perdonas. Cuando tú perdonas, Dios perdona, ¡y los demás aprenden a perdonar!</p>
+    </div>
+
+    <hr>
+
+    <!-- cierre / reflexión adicional -->
+    <div class="footer-note">
+      <p><strong>El perdón transforma.</strong> Cada una de estas enseñanzas nos invita a vivir en la libertad que Cristo nos da, y a extender esa misma gracia a quienes nos rodean. Que el Espíritu Santo te guíe en el camino del perdón.</p>
+    </div>
+
+  </div>
+</body>
+</html>
